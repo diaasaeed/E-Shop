@@ -1,0 +1,25 @@
+:root {
+  --c-surface-container: 234 237 255;
+  --c-surface: 250 248 255;
+  --c-outline: 118 117 134;
+  --c-surface-dim: 210 217 244;
+  --c-primary: 70 72 212;
+  --c-on-surface-variant: 70 69 84;
+  --c-on-primary: 255 255 255;
+  --c-error: 186 26 26;
+  --c-on-surface: 19 27 46;
+  --c-background: 250 248 255;
+}
+
+.shop-theme {
+  --c-surface-container: 241 245 249;
+  --c-surface: 255 255 255;
+  --c-outline: 226 232 240;
+  --c-surface-dim: 248 250 252;
+  --c-primary: 99 102 241;
+  --c-on-surface-variant: 71 85 105;
+  --c-on-primary: 0 0 0;
+  --c-error: 220 38 38;
+  --c-on-surface: 15 23 42;
+  --c-background: 255 255 255;
+}
