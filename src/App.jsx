@@ -24,6 +24,15 @@ import WishlistPage from './pages/WishlistPage';
 import CartPage from './pages/CartPage';
 import CheckoutAddressPage from './pages/CheckoutAddressPage';
 import CheckoutPaymentPage from './pages/CheckoutPaymentPage';
+import AdminLoginPage from './pages/admin/AdminLoginPage';
+import AdminDashboardPage from './pages/admin/AdminDashboardPage';
+import AdminOrdersPage from './pages/admin/AdminOrdersPage';
+import AdminCreateOrderPage from './pages/admin/AdminCreateOrderPage';
+import AdminCategoriesPage from './pages/admin/AdminCategoriesPage';
+import AdminProductsPage from './pages/admin/AdminProductsPage';
+import AdminHomeSliderPage from './pages/admin/AdminHomeSliderPage';
+import AdminHomeSectionsPage from './pages/admin/AdminHomeSectionsPage';
+import AdminUsersPage from './pages/admin/AdminUsersPage';
 
 export default function App() {
   return (
@@ -31,6 +40,7 @@ export default function App() {
       <ShopProvider>
         <BrowserRouter>
           <Routes>
+            {/* Auth Flow */}
             <Route path="/" element={<SplashPage />} />
             <Route path="/login" element={<LoginPage />} />
             <Route path="/signup" element={<SignUpPage />} />
@@ -39,6 +49,7 @@ export default function App() {
             <Route path="/create-password" element={<CreateNewPasswordPage />} />
             <Route path="/reset-success" element={<PasswordResetSuccessPage />} />
 
+            {/* Customer Storefront */}
             <Route path="/home" element={<HomePage />} />
             <Route path="/categories" element={<CategoriesPage />} />
             <Route path="/categories/:slug" element={<CategoryProductsPage />} />
@@ -54,6 +65,18 @@ export default function App() {
             <Route path="/cart" element={<CartPage />} />
             <Route path="/checkout/address" element={<CheckoutAddressPage />} />
             <Route path="/checkout/payment" element={<CheckoutPaymentPage />} />
+
+            {/* Admin Console */}
+            <Route path="/admin" element={<AdminLoginPage />} />
+            <Route path="/admin/login" element={<AdminLoginPage />} />
+            <Route path="/admin/dashboard" element={<AdminDashboardPage />} />
+            <Route path="/admin/orders" element={<AdminOrdersPage />} />
+            <Route path="/admin/create-order" element={<AdminCreateOrderPage />} />
+            <Route path="/admin/categories" element={<AdminCategoriesPage />} />
+            <Route path="/admin/products" element={<AdminProductsPage />} />
+            <Route path="/admin/home-slider" element={<AdminHomeSliderPage />} />
+            <Route path="/admin/home-sections" element={<AdminHomeSectionsPage />} />
+            <Route path="/admin/users" element={<AdminUsersPage />} />
 
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
